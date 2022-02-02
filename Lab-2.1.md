@@ -17,3 +17,8 @@ and then coming back to log01:
 1. ls -lR --color /var/log/remote-syslog/
 now it's time to test it:
 1. cat /var/log/remote-syslog/web01-miranda/2022.02.30.SEC350.log
+
+# changing the forwarding authentication events:
+in web01 I went to the /etc/rsyslog.d/sec350.conf to edit it.
+in there I added a line in it to forward to our log01 system:
+1. authpriv.* @172.16.50.5
