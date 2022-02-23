@@ -38,7 +38,7 @@
 
 ## Set protocol
 `set protocols rip interface eth2`\
-`set protocols rip network '172.16.50.0/29'`\
+`set protocols rip network '172.16.50.0/29'`
 
 ## nat destination 
 `set nat destination rule 10 description 'HTTP WEB01'`\
@@ -51,13 +51,13 @@
 ## zone policy
 `set zone-policy zone WAN interface 'eth0'`\
 `set zone-policy zone DMZ interface 'eth1'`\
-`set zone-policy zone LAN interface 'eth2'`\
+`set zone-policy zone LAN interface 'eth2'`
 
 ## Wan to DMZ
 `set firewall name WAN-to-DMZ default-action 'drop'`\
 `set firewall name WAN-to-DMZ enable-default-log`\
 `set firewall name WAN-to-DMZ rule 1 action 'accept'`\
-`set firewall name WAN-to-DMZ rule 1 state established 'enable'`\
+`set firewall name WAN-to-DMZ rule 1 state established 'enable'`
 
 `set firewall name WAN-to-DMZ rule 10 action 'accept'`\
 `set firewall name WAN-to-DMZ rule 10 description 'Allow WAN Access to Web01 HTTP'`\
@@ -72,7 +72,7 @@
 `set firewall name DMZ-to-WAN rule 1 state established 'enable'`\
 `set firewall name DMZ-to-WAN rule 10 action 'accept'`\
 `set firewall name DMZ-to-WAN rule 10 destination port '123'`\
-`set firewall name DMZ-to-WAN rule 10 protocol 'udp'`\
+`set firewall name DMZ-to-WAN rule 10 protocol 'udp'`
 
 ## lan to dmz
 `set firewall name LAN-to-DMZ default-action 'drop'`\
@@ -81,20 +81,20 @@
 `set firewall name LAN-to-DMZ rule 10 description 'LAN Access to Web01 HTTP'`\
 `set firewall name LAN-to-DMZ rule 10 destination address '172.16.50.3'`\
 `set firewall name LAN-to-DMZ rule 10 destination port '80'`\
-`set firewall name LAN-to-DMZ rule 10 protocol 'tcp'`\
+`set firewall name LAN-to-DMZ rule 10 protocol 'tcp'`
 
 `set firewall name LAN-to-DMZ rule 20 action 'accept'`\
 `set firewall name LAN-to-DMZ rule 20 destination address '172.16.50.0/29'`\
 `set firewall name LAN-to-DMZ rule 20 destination port '22'`\
 `set firewall name LAN-to-DMZ rule 20 protocol 'tcp'`\
-`set firewall name LAN-to-DMZ rule 20 source address '172.16.200.11'`\
+`set firewall name LAN-to-DMZ rule 20 source address '172.16.200.11'`
 
 
 ## dmz to lan
 `set firewall name DMZ-to-LAN default-action 'drop'`\
 `set firewall name DMZ-to-LAN enable-default-log`\
 `set firewall name DMZ-to-LAN rule 1 action 'accept'`\
-`set firewall name DMZ-to-LAN rule 1 state established 'enable'`\
+`set firewall name DMZ-to-LAN rule 1 state established 'enable'`
 
 `set firewall name DMZ-to-LAN rule 10 action 'accept'`\
 `set firewall name DMZ-to-LAN rule 10 description 'Log messages from DMZ to Log01'`\
@@ -115,10 +115,10 @@
 
 ## ZOne policy link them commands
 `set zone-policy zone DMZ from LAN firewall name 'LAN-to-DMZ'`\
-`set zone-policy zone LAN from DMZ firewall name 'DMZ-to-LAN'`\
+`set zone-policy zone LAN from DMZ firewall name 'DMZ-to-LAN'`
 
 `set zone-policy zone DMZ from WAN firewall name 'WAN-to-DMZ'`\
-`set zone-policy zone WAN from DMZ firewall name 'DMZ-to-WAN'`\
+`set zone-policy zone WAN from DMZ firewall name 'DMZ-to-WAN'`
 
 `set zone-policy zone LAN from WAN firewall name 'WAN-to-LAN'`\
-`set zone-policy zone WAN from LAN firewall name 'LAN-to-WAN'`\
+`set zone-policy zone WAN from LAN firewall name 'LAN-to-WAN'`
