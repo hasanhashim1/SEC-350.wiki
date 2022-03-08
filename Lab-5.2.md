@@ -88,7 +88,7 @@ and I Changed URL to the wizard http://log01-sarah.sarah.local:9000/api
 and paste api token into section/
 Instal
 
-
+# Reflection
 * What went right and what went wrong for you in this lab?
 I had hard time with firewall mangment and it was really bad and I spend a lot time working on that lab. I did not have any problems with ADDS/DNS all works fine.
 
