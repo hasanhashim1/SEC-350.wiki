@@ -84,7 +84,7 @@ Now we need to add firewall on log01 to allow 5044/tcp on it, to do that I used 
 next:
 Sidecar wizard/
 file explore, this pc, local disk, sec350, sidecar/
-and I Changed URL to the wizard http://log01-sarah.sarah.local:9000/api
+and I Changed URL to the wizard http://log01-hasan:9000/api
 and paste api token into section/
 Instal
 
