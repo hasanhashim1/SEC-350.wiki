@@ -86,8 +86,9 @@ on the jump box I used the following commands:\
 `auth,authpriv.*@172.16.200.10:1514;RYSYLOG_SyslogProtocol23Format`\
 `sudo systemctl restart rsyslog`
 
+# Reflection:
 Now we all done!
-I had some issues with firewalls but in the end I got them right.
+I had some issues with firewalls but in the end, I got them right. I did not add `set nat destination rule 30 translation address 172.16.50.4` with the rest of the nat rule and that got crazy.
 
 
 
